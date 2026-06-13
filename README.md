@@ -505,4 +505,4 @@ plot_prediction_comparison(y_true, y_pred, save_path='result.pdf')
 
 **版本**: v1.0.0  
 **最后更新**: 2026-06-13  
-**维护者**: Claude (数学建模绘图专家)
+**维护者**: cry.穷
